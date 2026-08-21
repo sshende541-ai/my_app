@@ -1,0 +1,3720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FutureYou — Become More</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================================
+   FUTUREYOU
+   PREMIUM ONE-PAGE E-COMMERCE
+========================================================= */
+
+:root{
+    --ink:#19151d;
+    --muted:#77717b;
+    --cream:#f8f5ef;
+    --paper:#fffdfa;
+    --purple:#7052b7;
+    --purple-dark:#4b337f;
+    --lavender:#eee7ff;
+    --peach:#f5d5ca;
+    --coral:#df765f;
+    --gold:#e5bd61;
+    --green:#78927c;
+    --line:#e8e2e8;
+    --white:#fff;
+
+    --shadow:0 25px 70px rgba(52,35,65,.12);
+    --soft-shadow:0 12px 35px rgba(52,35,65,.09);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    overflow-x:hidden;
+}
+
+button,
+input{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+.section{
+    padding:110px 0;
+}
+
+.label{
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--purple);
+    margin-bottom:14px;
+}
+
+.title{
+    font-family:"Playfair Display",serif;
+    font-size:50px;
+    line-height:1.05;
+    letter-spacing:-1.5px;
+}
+
+.muted{
+    color:var(--muted);
+    line-height:1.8;
+    font-size:13px;
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar{
+    height:78px;
+    position:sticky;
+    top:0;
+    z-index:999;
+
+    background:rgba(248,245,239,.88);
+    backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(232,226,232,.8);
+}
+
+.nav-inner{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:11px;
+}
+
+.logo-mark{
+    width:43px;
+    height:43px;
+    border-radius:50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.logo-ring{
+    position:absolute;
+    inset:3px;
+    border:1.8px solid var(--purple);
+    border-radius:50%;
+}
+
+.logo-ring::before{
+    content:"";
+    position:absolute;
+    inset:5px;
+    border:1px solid var(--coral);
+    border-radius:50%;
+}
+
+.logo-mark span{
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    font-size:12px;
+    color:var(--purple-dark);
+    position:relative;
+}
+
+.logo-name{
+    font-size:19px;
+    font-weight:700;
+    letter-spacing:-.6px;
+}
+
+.logo-name span{
+    color:var(--purple);
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    font-size:12px;
+    color:#625d65;
+    transition:.25s;
+}
+
+.nav-links a:hover{
+    color:var(--purple);
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.nav-btn{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:white;
+    transition:.25s;
+}
+
+.nav-btn:hover{
+    background:var(--purple);
+    color:white;
+    transform:translateY(-2px);
+}
+
+.cart-wrap{
+    position:relative;
+}
+
+.cart-number{
+    position:absolute;
+    top:-2px;
+    right:-2px;
+
+    width:17px;
+    height:17px;
+
+    background:var(--coral);
+    color:white;
+
+    font-size:9px;
+    font-weight:700;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+    min-height:calc(100vh - 78px);
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:var(--lavender);
+    top:-250px;
+    right:-100px;
+    z-index:-1;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:#fff0e9;
+    bottom:-150px;
+    left:-80px;
+    z-index:-1;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.hero-small{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:8px 13px;
+    border-radius:30px;
+
+    background:white;
+    border:1px solid var(--line);
+    box-shadow:var(--soft-shadow);
+
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+
+    color:var(--purple);
+
+    margin-bottom:25px;
+}
+
+.hero-small i{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--coral);
+}
+
+.hero h1{
+    font-family:"Playfair Display",serif;
+    font-size:76px;
+    line-height:.98;
+    letter-spacing:-4px;
+    max-width:680px;
+}
+
+.hero h1 em{
+    color:var(--purple);
+    font-style:normal;
+    position:relative;
+}
+
+.hero h1 em::after{
+    content:"";
+    position:absolute;
+    width:92%;
+    height:8px;
+    background:var(--gold);
+    bottom:2px;
+    left:4px;
+    z-index:-1;
+    transform:rotate(-2deg);
+}
+
+.hero-text{
+    max-width:540px;
+    margin:28px 0;
+    color:var(--muted);
+    font-size:14px;
+    line-height:1.85;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.primary{
+    border:0;
+    background:var(--purple);
+    color:white;
+    padding:15px 23px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:700;
+    box-shadow:0 12px 30px rgba(112,82,183,.25);
+    transition:.3s;
+}
+
+.primary:hover{
+    background:var(--purple-dark);
+    transform:translateY(-3px);
+}
+
+.outline{
+    background:white;
+    border:1px solid var(--line);
+    color:var(--ink);
+    padding:14px 22px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.outline:hover{
+    border-color:var(--purple);
+    color:var(--purple);
+}
+
+.hero-proof{
+    display:flex;
+    gap:28px;
+    margin-top:38px;
+}
+
+.proof{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    font-size:10px;
+    color:var(--muted);
+}
+
+.proof b{
+    color:var(--ink);
+}
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.hero-art{
+    height:570px;
+    position:relative;
+}
+
+.art-bg{
+    position:absolute;
+    width:400px;
+    height:470px;
+    border-radius:220px 220px 25px 25px;
+    background:#e7defa;
+    right:25px;
+    top:50px;
+    transform:rotate(7deg);
+}
+
+.art-main{
+    position:absolute;
+    width:335px;
+    height:470px;
+    background:#302449;
+    border-radius:180px 180px 25px 25px;
+    right:80px;
+    top:35px;
+    overflow:hidden;
+    box-shadow:30px 30px 80px rgba(45,30,60,.25);
+}
+
+.art-main::before{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:#6e50b3;
+    top:-100px;
+    right:-80px;
+}
+
+.art-main::after{
+    content:"";
+    position:absolute;
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.13);
+    bottom:-80px;
+    left:-50px;
+}
+
+.art-content{
+    position:absolute;
+    inset:0;
+    padding:35px;
+    z-index:2;
+    color:white;
+}
+
+.art-top{
+    display:flex;
+    justify-content:space-between;
+    font-size:8px;
+    letter-spacing:1.5px;
+    color:#bdb1cf;
+}
+
+.art-orbit{
+    width:150px;
+    height:150px;
+    margin:70px auto 40px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.2);
+    position:relative;
+}
+
+.art-orbit::before{
+    content:"";
+    position:absolute;
+    inset:25px;
+    border-radius:50%;
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #f5d27a,
+            #e37860 40%,
+            #6847a7
+        );
+    box-shadow:0 0 55px rgba(229,189,97,.25);
+}
+
+.orbit-dot{
+    position:absolute;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#f5d27a;
+    top:8px;
+    left:68px;
+    box-shadow:0 0 20px #f5d27a;
+}
+
+.art-main h2{
+    font-family:"Playfair Display",serif;
+    font-size:34px;
+    line-height:1.02;
+}
+
+.art-main p{
+    color:#bcb5c5;
+    font-size:10px;
+    line-height:1.7;
+    margin-top:12px;
+}
+
+/* floating cards */
+
+.float{
+    position:absolute;
+    background:white;
+    border:1px solid var(--line);
+    border-radius:15px;
+    box-shadow:var(--shadow);
+    z-index:10;
+}
+
+.float-a{
+    width:185px;
+    padding:18px;
+    top:70px;
+    left:0;
+    transform:rotate(-5deg);
+}
+
+.float-b{
+    width:200px;
+    padding:18px;
+    right:-5px;
+    bottom:65px;
+    transform:rotate(4deg);
+}
+
+.float-c{
+    width:135px;
+    padding:15px;
+    left:20px;
+    bottom:35px;
+    transform:rotate(-3deg);
+}
+
+.float-label{
+    font-size:8px;
+    text-transform:uppercase;
+    letter-spacing:1.3px;
+    color:#99929b;
+}
+
+.float-title{
+    font-family:"Playfair Display",serif;
+    font-size:20px;
+    margin-top:7px;
+}
+
+.float-small{
+    color:var(--muted);
+    font-size:9px;
+    margin-top:5px;
+}
+
+.progress{
+    height:5px;
+    background:#eee;
+    border-radius:10px;
+    overflow:hidden;
+    margin-top:12px;
+}
+
+.progress span{
+    display:block;
+    width:78%;
+    height:100%;
+    background:linear-gradient(90deg,var(--purple),var(--coral));
+}
+
+.mini-stars{
+    color:var(--gold);
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+/* =========================================================
+   MARQUEE
+========================================================= */
+
+.marquee{
+    overflow:hidden;
+    background:var(--ink);
+    color:white;
+    padding:14px 0;
+}
+
+.marquee-track{
+    width:max-content;
+    display:flex;
+    gap:45px;
+    animation:move 22s linear infinite;
+}
+
+.marquee-item{
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    white-space:nowrap;
+}
+
+.marquee-item span{
+    color:var(--gold);
+    margin-left:45px;
+}
+
+@keyframes move{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+/* =========================================================
+   DISCOVER
+========================================================= */
+
+.discover{
+    background:white;
+}
+
+.heading-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    margin-bottom:45px;
+}
+
+.heading-note{
+    max-width:300px;
+}
+
+.persona-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:16px;
+}
+
+.persona{
+    height:310px;
+    border-radius:20px;
+    padding:25px;
+    position:relative;
+    overflow:hidden;
+    transition:.35s;
+    border:1px solid transparent;
+}
+
+.persona:hover{
+    transform:translateY(-9px);
+    box-shadow:var(--shadow);
+}
+
+.purple{
+    background:#eee8ff;
+}
+
+.peach{
+    background:#fff0ea;
+}
+
+.gold{
+    background:#fff7dc;
+}
+
+.green{
+    background:#eaf2eb;
+}
+
+.persona-number{
+    font-size:9px;
+    color:#89828d;
+}
+
+.persona-icon{
+    width:62px;
+    height:62px;
+    border-radius:18px;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    margin:42px 0 22px;
+    box-shadow:0 10px 25px rgba(40,30,50,.08);
+}
+
+.persona h3{
+    font-family:"Playfair Display",serif;
+    font-size:27px;
+}
+
+.persona p{
+    color:#716b75;
+    font-size:10px;
+    line-height:1.65;
+    max-width:200px;
+    margin-top:8px;
+}
+
+.persona-arrow{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    border:1px solid rgba(50,40,60,.1);
+    background:white;
+}
+
+.persona-decoration{
+    position:absolute;
+    width:150px;
+    height:150px;
+    border:1px solid rgba(50,40,60,.08);
+    border-radius:50%;
+    right:-65px;
+    top:-55px;
+}
+
+/* =========================================================
+   QUIZ
+========================================================= */
+
+.quiz{
+    background:#211d28;
+    color:white;
+    overflow:hidden;
+    position:relative;
+}
+
+.quiz::after{
+    content:"";
+    position:absolute;
+    width:550px;
+    height:550px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.06);
+    right:-230px;
+    top:-250px;
+}
+
+.quiz-grid{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:80px;
+    align-items:center;
+}
+
+.quiz .label{
+    color:#bca9df;
+}
+
+.quiz-title{
+    font-family:"Playfair Display",serif;
+    font-size:53px;
+    line-height:1.04;
+}
+
+.quiz-text{
+    color:#aaa2ae;
+    font-size:13px;
+    line-height:1.8;
+    margin-top:20px;
+    max-width:410px;
+}
+
+.quiz-box{
+    background:#fffdfa;
+    color:var(--ink);
+    border-radius:22px;
+    padding:38px;
+    position:relative;
+    z-index:2;
+    box-shadow:0 30px 90px rgba(0,0,0,.25);
+}
+
+.quiz-meta{
+    display:flex;
+    justify-content:space-between;
+    font-size:9px;
+    color:#918b94;
+    letter-spacing:1px;
+    margin-bottom:25px;
+}
+
+.question{
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+    line-height:1.2;
+    margin-bottom:24px;
+}
+
+.options{
+    display:grid;
+    gap:10px;
+}
+
+.option{
+    padding:15px;
+    text-align:left;
+    border:1px solid var(--line);
+    background:white;
+    border-radius:10px;
+    font-size:11px;
+    transition:.25s;
+}
+
+.option:hover{
+    border-color:var(--purple);
+    background:var(--lavender);
+    transform:translateX(5px);
+}
+
+.result{
+    display:none;
+}
+
+.result-icon{
+    width:64px;
+    height:64px;
+    border-radius:18px;
+    background:var(--lavender);
+    color:var(--purple);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.result h3{
+    font-family:"Playfair Display",serif;
+    font-size:37px;
+}
+
+.result p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.7;
+    margin:10px 0 24px;
+}
+
+/* =========================================================
+   SHOP
+========================================================= */
+
+.shop{
+    background:var(--cream);
+}
+
+.shop-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    margin-bottom:38px;
+}
+
+.search{
+    width:280px;
+    padding:13px 16px;
+    border:1px solid var(--line);
+    background:white;
+    border-radius:8px;
+    outline:none;
+    font-size:11px;
+}
+
+.search:focus{
+    border-color:var(--purple);
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:17px;
+}
+
+.product{
+    background:white;
+    border:1px solid var(--line);
+    border-radius:17px;
+    overflow:hidden;
+    transition:.35s;
+    position:relative;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow);
+}
+
+.product-visual{
+    height:245px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.product:nth-child(1) .product-visual{background:#eee7ff;}
+.product:nth-child(2) .product-visual{background:#fff0eb;}
+.product:nth-child(3) .product-visual{background:#e9f1eb;}
+.product:nth-child(4) .product-visual{background:#fff6da;}
+.product:nth-child(5) .product-visual{background:#e9edf8;}
+.product:nth-child(6) .product-visual{background:#f2e8f4;}
+.product:nth-child(7) .product-visual{background:#eaf2ee;}
+.product:nth-child(8) .product-visual{background:#f7e9e5;}
+
+.product-badge{
+    position:absolute;
+    top:12px;
+    left:12px;
+    background:white;
+    padding:7px 10px;
+    border-radius:20px;
+    color:var(--purple);
+    font-size:8px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.heart{
+    position:absolute;
+    right:12px;
+    top:12px;
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:white;
+    border:1px solid var(--line);
+    z-index:2;
+}
+
+.product-shape{
+    width:112px;
+    height:150px;
+    background:white;
+    border-radius:8px;
+    box-shadow:18px 20px 35px rgba(40,30,50,.13);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:39px;
+    transform:rotate(-5deg);
+    transition:.4s;
+}
+
+.product:hover .product-shape{
+    transform:rotate(0) translateY(-9px) scale(1.04);
+}
+
+.product-info{
+    padding:19px;
+}
+
+.category{
+    font-size:8px;
+    color:var(--purple);
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1.4px;
+}
+
+.product h3{
+    font-family:"Playfair Display",serif;
+    font-size:20px;
+    margin:7px 0;
+}
+
+.product-desc{
+    font-size:10px;
+    color:var(--muted);
+    line-height:1.6;
+    min-height:34px;
+}
+
+.product-bottom{
+    margin-top:17px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.price{
+    font-weight:700;
+    font-size:14px;
+}
+
+.add{
+    background:var(--ink);
+    color:white;
+    border:0;
+    border-radius:6px;
+    padding:9px 13px;
+    font-size:9px;
+    transition:.25s;
+}
+
+.add:hover{
+    background:var(--purple);
+}
+
+/* =========================================================
+   BENTO
+========================================================= */
+
+.bento{
+    background:white;
+}
+
+.bento-grid{
+    display:grid;
+    grid-template-columns:1.3fr .7fr .7fr;
+    grid-template-rows:220px 220px;
+    gap:16px;
+}
+
+.bento-card{
+    border-radius:20px;
+    padding:28px;
+    position:relative;
+    overflow:hidden;
+}
+
+.bento-large{
+    grid-row:span 2;
+    background:#302449;
+    color:white;
+}
+
+.bento-large .label{
+    color:#c0afe2;
+}
+
+.bento-large h2{
+    font-family:"Playfair Display",serif;
+    font-size:43px;
+    line-height:1.05;
+    max-width:400px;
+}
+
+.bento-large p{
+    color:#bbb2c3;
+    font-size:11px;
+    line-height:1.7;
+    max-width:330px;
+    margin-top:15px;
+}
+
+.bento-orbit{
+    position:absolute;
+    width:280px;
+    height:280px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:50%;
+    right:-100px;
+    bottom:-100px;
+}
+
+.bento-orbit::before{
+    content:"";
+    position:absolute;
+    inset:50px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#f1c85e,#df765f,#7052b7);
+}
+
+.bento-light{
+    background:#eee8ff;
+}
+
+.bento-peach{
+    background:#fff0eb;
+}
+
+.bento-gold{
+    background:#fff7dd;
+}
+
+.bento-card h3{
+    font-family:"Playfair Display",serif;
+    font-size:25px;
+    position:relative;
+    z-index:2;
+}
+
+.bento-card p{
+    color:#716b75;
+    font-size:10px;
+    line-height:1.6;
+    max-width:180px;
+    margin-top:7px;
+    position:relative;
+    z-index:2;
+}
+
+.bento-icon{
+    font-size:27px;
+    margin-bottom:35px;
+}
+
+/* =========================================================
+   COLLECTION
+========================================================= */
+
+.collection{
+    background:var(--cream);
+}
+
+.collection-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.collection-card{
+    min-height:390px;
+    border-radius:22px;
+    padding:38px;
+    position:relative;
+    overflow:hidden;
+}
+
+.collection-card:first-child{
+    background:
+    linear-gradient(140deg,#4d3780,#8468c5);
+    color:white;
+}
+
+.collection-card:last-child{
+    background:#fff0e8;
+}
+
+.collection-card .label{
+    color:#d4c8e9;
+}
+
+.collection-card:last-child .label{
+    color:var(--coral);
+}
+
+.collection-card h2{
+    font-family:"Playfair Display",serif;
+    font-size:43px;
+    line-height:1.05;
+    max-width:400px;
+}
+
+.collection-card p{
+    font-size:11px;
+    line-height:1.8;
+    max-width:330px;
+    margin:15px 0 25px;
+    color:#d8d0e0;
+}
+
+.collection-card:last-child p{
+    color:#776f75;
+}
+
+.collection-circle{
+    position:absolute;
+    width:270px;
+    height:270px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.17);
+    right:-80px;
+    bottom:-100px;
+}
+
+.collection-card:last-child .collection-circle{
+    border-color:rgba(80,50,50,.09);
+}
+
+.collection-circle::after{
+    content:"";
+    position:absolute;
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:rgba(255,255,255,.12);
+    top:55px;
+    left:55px;
+}
+
+/* =========================================================
+   WHY FUTUREYOU
+========================================================= */
+
+.why{
+    background:white;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:80px;
+    align-items:start;
+}
+
+.why-title{
+    position:sticky;
+    top:120px;
+}
+
+.reasons{
+    display:grid;
+    gap:13px;
+}
+
+.reason{
+    display:grid;
+    grid-template-columns:55px 1fr;
+    gap:20px;
+    padding:25px;
+    border:1px solid var(--line);
+    border-radius:16px;
+    transition:.3s;
+}
+
+.reason:hover{
+    border-color:#d6c9e9;
+    transform:translateX(6px);
+    box-shadow:var(--soft-shadow);
+}
+
+.reason-icon{
+    width:50px;
+    height:50px;
+    border-radius:15px;
+    background:var(--lavender);
+    color:var(--purple);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.reason h3{
+    font-family:"Playfair Display",serif;
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.reason p{
+    color:var(--muted);
+    font-size:10px;
+    line-height:1.7;
+}
+
+/* =========================================================
+   TESTIMONIALS
+========================================================= */
+
+.testimonials{
+    background:#f1edf7;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:17px;
+}
+
+.testimonial{
+    background:white;
+    border-radius:18px;
+    padding:28px;
+    border:1px solid var(--line);
+}
+
+.stars{
+    color:var(--gold);
+    letter-spacing:3px;
+    font-size:11px;
+}
+
+.quote{
+    font-family:"Playfair Display",serif;
+    font-size:20px;
+    line-height:1.45;
+    margin:22px 0;
+}
+
+.person{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.avatar{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:var(--lavender);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--purple);
+    font-weight:700;
+    font-size:11px;
+}
+
+.person small{
+    color:var(--muted);
+    font-size:9px;
+}
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.profile{
+    background:var(--cream);
+}
+
+.profile-grid{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:17px;
+}
+
+.profile-card{
+    background:white;
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:30px;
+}
+
+.profile-avatar{
+    width:72px;
+    height:72px;
+    border-radius:22px;
+    background:linear-gradient(135deg,var(--purple),var(--coral));
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:"Playfair Display",serif;
+    font-size:24px;
+    margin-bottom:18px;
+}
+
+.profile-card h3{
+    font-family:"Playfair Display",serif;
+    font-size:24px;
+}
+
+.profile-card p{
+    color:var(--muted);
+    font-size:10px;
+    margin-top:5px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.stat{
+    background:white;
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:27px;
+}
+
+.stat-icon{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.stat small{
+    color:var(--muted);
+    font-size:8px;
+    text-transform:uppercase;
+    letter-spacing:1.3px;
+}
+
+.stat strong{
+    display:block;
+    font-family:"Playfair Display",serif;
+    font-size:32px;
+    margin-top:7px;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+    background:#17141a;
+    color:white;
+    padding:70px 0 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1fr;
+    gap:45px;
+    padding-bottom:55px;
+}
+
+.footer-brand{
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+}
+
+.footer-brand span{
+    color:#a58bd6;
+}
+
+.footer-text{
+    color:#858088;
+    font-size:10px;
+    line-height:1.8;
+    max-width:280px;
+    margin-top:13px;
+}
+
+footer h4{
+    font-size:9px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    margin-bottom:17px;
+}
+
+footer a{
+    display:block;
+    color:#858088;
+    font-size:10px;
+    margin-bottom:11px;
+}
+
+footer a:hover{
+    color:white;
+}
+
+.copyright{
+    border-top:1px solid #302b33;
+    padding-top:22px;
+    color:#646068;
+    font-size:9px;
+}
+
+/* =========================================================
+   CART
+========================================================= */
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(25,20,30,.4);
+    backdrop-filter:blur(4px);
+    z-index:2000;
+    display:none;
+}
+
+.overlay.show{
+    display:block;
+}
+
+.cart{
+    position:fixed;
+    right:-430px;
+    top:0;
+    width:410px;
+    max-width:92%;
+    height:100vh;
+    background:white;
+    z-index:3000;
+    padding:28px;
+    transition:.4s;
+    box-shadow:-25px 0 70px rgba(0,0,0,.15);
+}
+
+.cart.open{
+    right:0;
+}
+
+.cart-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+}
+
+.cart-head h3{
+    font-family:"Playfair Display",serif;
+    font-size:25px;
+}
+
+.close{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:white;
+}
+
+.cart-items{
+    padding-top:20px;
+}
+
+.cart-item{
+    padding:14px 0;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    font-size:11px;
+}
+
+.cart-item small{
+    color:var(--muted);
+}
+
+.remove{
+    background:none;
+    border:0;
+    color:#c25d5d;
+    font-size:9px;
+}
+
+.cart-bottom{
+    position:absolute;
+    left:28px;
+    right:28px;
+    bottom:25px;
+}
+
+.total{
+    display:flex;
+    justify-content:space-between;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+/* =========================================================
+   TOAST
+========================================================= */
+
+.toast{
+    position:fixed;
+    left:50%;
+    bottom:25px;
+    transform:translate(-50%,100px);
+    background:var(--ink);
+    color:white;
+    padding:13px 20px;
+    border-radius:8px;
+    font-size:10px;
+    opacity:0;
+    z-index:5000;
+    transition:.3s;
+}
+
+.toast.show{
+    opacity:1;
+    transform:translate(-50%,0);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1000px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero-grid,
+    .quiz-grid,
+    .why-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        padding:80px 0;
+    }
+
+    .hero h1{
+        font-size:60px;
+    }
+
+    .persona-grid,
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .bento-grid{
+        grid-template-columns:1fr 1fr;
+        grid-template-rows:auto;
+    }
+
+    .bento-large{
+        grid-column:span 2;
+        grid-row:auto;
+        min-height:400px;
+    }
+
+    .collection-grid{
+        grid-template-columns:1fr;
+    }
+
+    .testimonial-grid{
+        grid-template-columns:1fr;
+    }
+
+    .why-title{
+        position:static;
+    }
+
+    .profile-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:650px){
+
+    .section{
+        padding:75px 0;
+    }
+
+    .hero h1{
+        font-size:45px;
+        letter-spacing:-2px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .hero-proof{
+        flex-direction:column;
+        gap:9px;
+    }
+
+    .hero-art{
+        height:450px;
+    }
+
+    .art-main{
+        right:50px;
+        width:280px;
+        height:400px;
+    }
+
+    .art-bg{
+        width:320px;
+        height:410px;
+    }
+
+    .float-a{
+        left:-5px;
+    }
+
+    .float-b{
+        right:-5px;
+    }
+
+    .heading-row,
+    .shop-top{
+        display:block;
+    }
+
+    .heading-note,
+    .search{
+        margin-top:20px;
+    }
+
+    .search{
+        width:100%;
+    }
+
+    .persona-grid,
+    .products,
+    .testimonial-grid,
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .bento-grid{
+        display:block;
+    }
+
+    .bento-card{
+        margin-bottom:15px;
+        min-height:220px;
+    }
+
+    .bento-large{
+        min-height:370px;
+    }
+
+    .collection-card{
+        min-height:350px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .title{
+        font-size:38px;
+    }
+
+    .quiz-title{
+        font-size:40px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<header class="navbar">
+
+<div class="container nav-inner">
+
+<a href="#home" class="logo">
+
+<div class="logo-mark">
+    <div class="logo-ring"></div>
+    <span>FY</span>
+</div>
+
+<div class="logo-name">
+    Future<span>You</span>
+</div>
+
+</a>
+
+<nav class="nav-links">
+<a href="#home">Home</a>
+<a href="#discover">Discover</a>
+<a href="#shop">Shop</a>
+<a href="#why">Our Story</a>
+<a href="#profile">My FutureYou</a>
+</nav>
+
+<div class="nav-actions">
+
+<button class="nav-btn"
+onclick="showToast('Search is ready ✦')">
+⌕
+</button>
+
+<button class="nav-btn"
+onclick="showToast('Your wishlist is waiting ♡')">
+♡
+</button>
+
+<div class="cart-wrap">
+
+<button class="nav-btn"
+onclick="openCart()">
+🛍
+</button>
+
+<div class="cart-number" id="cartNumber">0</div>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero" id="home">
+
+<div class="container hero-grid">
+
+<div>
+
+<div class="hero-small">
+<i></i>
+A store for your next chapter
+</div>
+
+<h1>
+Don't shop for
+who you are.
+Shop for who
+you'll <em>become.</em>
+</h1>
+
+<p class="hero-text">
+
+FutureYou is a new kind of e-commerce experience.
+Discover thoughtfully selected products based on
+the person, ambition and lifestyle you're building.
+
+</p>
+
+<div class="hero-buttons">
+
+<button class="primary"
+onclick="scrollToSection('discover')">
+Discover My Future →
+</button>
+
+<button class="outline"
+onclick="scrollToSection('shop')">
+Explore Collection
+</button>
+
+</div>
+
+<div class="hero-proof">
+
+<div class="proof">
+✓ <b>Personalized</b>
+</div>
+
+<div class="proof">
+✓ <b>Curated products</b>
+</div>
+
+<div class="proof">
+✓ <b>Made for growth</b>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- HERO ART -->
+
+<div class="hero-art">
+
+<div class="art-bg"></div>
+
+<div class="art-main">
+
+<div class="art-content">
+
+<div class="art-top">
+<span>FUTUREYOU</span>
+<span>01 / 04</span>
+</div>
+
+<div class="art-orbit">
+<div class="orbit-dot"></div>
+</div>
+
+<h2>
+Your future
+is already
+taking shape.
+</h2>
+
+<p>
+Every small choice becomes
+part of the person you're becoming.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="float float-a">
+
+<div class="float-label">
+Your journey
+</div>
+
+<div class="float-title">
+78% closer
+</div>
+
+<div class="progress">
+<span></span>
+</div>
+
+</div>
+
+
+<div class="float float-b">
+
+<div class="mini-stars">
+★★★★★
+</div>
+
+<div class="float-title">
+4.9 / 5
+</div>
+
+<div class="float-small">
+Loved by future builders.
+</div>
+
+</div>
+
+
+<div class="float float-c">
+
+<div class="float-label">
+Direction
+</div>
+
+<div class="float-title">
+Creator ✦
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     MARQUEE
+========================================================= -->
+
+<div class="marquee">
+
+<div class="marquee-track">
+
+<div class="marquee-item">
+CREATE <span>✦</span>
+</div>
+
+<div class="marquee-item">
+LEARN <span>✦</span>
+</div>
+
+<div class="marquee-item">
+BUILD <span>✦</span>
+</div>
+
+<div class="marquee-item">
+EXPLORE <span>✦</span>
+</div>
+
+<div class="marquee-item">
+BECOME <span>✦</span>
+</div>
+
+<div class="marquee-item">
+CREATE <span>✦</span>
+</div>
+
+<div class="marquee-item">
+LEARN <span>✦</span>
+</div>
+
+<div class="marquee-item">
+BUILD <span>✦</span>
+</div>
+
+<div class="marquee-item">
+EXPLORE <span>✦</span>
+</div>
+
+<div class="marquee-item">
+BECOME <span>✦</span>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- =========================================================
+     DISCOVER
+========================================================= -->
+
+<section class="section discover" id="discover">
+
+<div class="container">
+
+<div class="heading-row">
+
+<div>
+
+<div class="label">
+Choose your direction
+</div>
+
+<h2 class="title">
+Who are you becoming?
+</h2>
+
+</div>
+
+<p class="muted heading-note">
+Your personality becomes your
+personalized shopping journey.
+</p>
+
+</div>
+
+
+<div class="persona-grid">
+
+
+<div class="persona purple"
+onclick="choosePersona('The Coder')">
+
+<div class="persona-number">01</div>
+
+<div class="persona-icon">⌘</div>
+
+<h3>The Coder</h3>
+
+<p>
+Build systems, solve problems and
+create the digital world around you.
+</p>
+
+<button class="persona-arrow">↗</button>
+
+<div class="persona-decoration"></div>
+
+</div>
+
+
+<div class="persona peach"
+onclick="choosePersona('The Creator')">
+
+<div class="persona-number">02</div>
+
+<div class="persona-icon">✦</div>
+
+<h3>The Creator</h3>
+
+<p>
+Turn imagination into something
+people can see, feel and remember.
+</p>
+
+<button class="persona-arrow">↗</button>
+
+<div class="persona-decoration"></div>
+
+</div>
+
+
+<div class="persona gold"
+onclick="choosePersona('The Scholar')">
+
+<div class="persona-number">03</div>
+
+<div class="persona-icon">⌑</div>
+
+<h3>The Scholar</h3>
+
+<p>
+Stay curious, learn deeply and
+keep moving your knowledge forward.
+</p>
+
+<button class="persona-arrow">↗</button>
+
+<div class="persona-decoration"></div>
+
+</div>
+
+
+<div class="persona green"
+onclick="choosePersona('The Founder')">
+
+<div class="persona-number">04</div>
+
+<div class="persona-icon">↗</div>
+
+<h3>The Founder</h3>
+
+<p>
+Take ideas seriously enough to
+turn them into something real.
+</p>
+
+<button class="persona-arrow">↗</button>
+
+<div class="persona-decoration"></div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     QUIZ
+========================================================= -->
+
+<section class="section quiz" id="journey">
+
+<div class="container quiz-grid">
+
+<div>
+
+<div class="label">
+FutureYou discovery
+</div>
+
+<h2 class="quiz-title">
+Your personality
+knows what you need.
+</h2>
+
+<p class="quiz-text">
+Answer a few simple questions and
+discover the collection that naturally
+fits your ambitions.
+</p>
+
+</div>
+
+
+<div class="quiz-box">
+
+<div id="questionBox">
+
+<div class="quiz-meta">
+<span>QUESTION 01</span>
+<span>FUTUREYOU</span>
+</div>
+
+<h3 class="question">
+What would you rather spend
+your free evening doing?
+</h3>
+
+<div class="options">
+
+<button class="option"
+onclick="finishQuiz('Creator')">
+✦ Create something completely new
+</button>
+
+<button class="option"
+onclick="finishQuiz('Coder')">
+⌘ Learn how something works
+</button>
+
+<button class="option"
+onclick="finishQuiz('Scholar')">
+⌑ Read, research and discover
+</button>
+
+<button class="option"
+onclick="finishQuiz('Founder')">
+↗ Build an idea into something bigger
+</button>
+
+</div>
+
+</div>
+
+
+<div class="result" id="quizResult">
+
+<div class="result-icon" id="resultIcon">
+✦
+</div>
+
+<div class="label">
+Your direction
+</div>
+
+<h3 id="resultTitle">
+The Creator
+</h3>
+
+<p id="resultText">
+Your collection is designed around
+creativity, expression and original ideas.
+</p>
+
+<button class="primary"
+onclick="scrollToSection('shop')">
+Explore My Collection →
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     SHOP
+========================================================= -->
+
+<section class="section shop" id="shop">
+
+<div class="container">
+
+<div class="shop-top">
+
+<div>
+
+<div class="label">
+FutureYou Store
+</div>
+
+<h2 class="title">
+Things that move you forward.
+</h2>
+
+</div>
+
+<input
+class="search"
+id="search"
+placeholder="Search the collection..."
+onkeyup="searchProducts()">
+
+</div>
+
+
+<div class="products">
+
+
+<!-- PRODUCT 1 -->
+
+<article class="product"
+data-name="focus notebook">
+
+<div class="product-visual">
+
+<span class="product-badge">
+Bestseller
+</span>
+
+<button class="heart"
+onclick="wishlistItem('Focus Notebook')">
+♡
+</button>
+
+<div class="product-shape">
+📓
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Scholar
+</div>
+
+<h3>Focus Notebook</h3>
+
+<p class="product-desc">
+For thoughts, plans and ideas worth keeping.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹299</span>
+
+<button class="add"
+onclick="addCart('Focus Notebook',299)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 2 -->
+
+<article class="product"
+data-name="creator journal">
+
+<div class="product-visual">
+
+<button class="heart"
+onclick="wishlistItem('Creator Journal')">
+♡
+</button>
+
+<div class="product-shape">
+✦
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Creator
+</div>
+
+<h3>Creator Journal</h3>
+
+<p class="product-desc">
+A beautiful place for ideas before they become projects.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹449</span>
+
+<button class="add"
+onclick="addCart('Creator Journal',449)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 3 -->
+
+<article class="product"
+data-name="coding desk kit">
+
+<div class="product-visual">
+
+<span class="product-badge">
+New
+</span>
+
+<button class="heart"
+onclick="wishlistItem('Coding Desk Kit')">
+♡
+</button>
+
+<div class="product-shape">
+⌘
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Coder
+</div>
+
+<h3>Coding Desk Kit</h3>
+
+<p class="product-desc">
+Essentials designed for deep digital work.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹799</span>
+
+<button class="add"
+onclick="addCart('Coding Desk Kit',799)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 4 -->
+
+<article class="product"
+data-name="daily planner">
+
+<div class="product-visual">
+
+<button class="heart"
+onclick="wishlistItem('Daily Planner')">
+♡
+</button>
+
+<div class="product-shape">
+☷
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Productivity
+</div>
+
+<h3>Daily Planner</h3>
+
+<p class="product-desc">
+Small actions. Clear direction. Better days.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹349</span>
+
+<button class="add"
+onclick="addCart('Daily Planner',349)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 5 -->
+
+<article class="product"
+data-name="creator stand">
+
+<div class="product-visual">
+
+<span class="product-badge">
+Popular
+</span>
+
+<button class="heart"
+onclick="wishlistItem('Creator Stand')">
+♡
+</button>
+
+<div class="product-shape">
+◫
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Creator
+</div>
+
+<h3>Creator Stand</h3>
+
+<p class="product-desc">
+A clean setup for recording and creating.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹599</span>
+
+<button class="add"
+onclick="addCart('Creator Stand',599)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 6 -->
+
+<article class="product"
+data-name="reading light">
+
+<div class="product-visual">
+
+<button class="heart"
+onclick="wishlistItem('Reading Light')">
+♡
+</button>
+
+<div class="product-shape">
+☼
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Scholar
+</div>
+
+<h3>Reading Light</h3>
+
+<p class="product-desc">
+Soft focused lighting for learning hours.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹699</span>
+
+<button class="add"
+onclick="addCart('Reading Light',699)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 7 -->
+
+<article class="product"
+data-name="idea cards">
+
+<div class="product-visual">
+
+<button class="heart"
+onclick="wishlistItem('Idea Cards')">
+♡
+</button>
+
+<div class="product-shape">
+◇
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Founder
+</div>
+
+<h3>Idea Cards</h3>
+
+<p class="product-desc">
+Prompts that turn thoughts into possibilities.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹249</span>
+
+<button class="add"
+onclick="addCart('Idea Cards',249)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- PRODUCT 8 -->
+
+<article class="product"
+data-name="focus headphones">
+
+<div class="product-visual">
+
+<button class="heart"
+onclick="wishlistItem('Focus Headphones')">
+♡
+</button>
+
+<div class="product-shape">
+◒
+</div>
+
+</div>
+
+<div class="product-info">
+
+<div class="category">
+Focus
+</div>
+
+<h3>Focus Headphones</h3>
+
+<p class="product-desc">
+For deep work, study sessions and quiet moments.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">₹1,299</span>
+
+<button class="add"
+onclick="addCart('Focus Headphones',1299)">
+Add +
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     BENTO SECTION
+========================================================= -->
+
+<section class="section bento">
+
+<div class="container">
+
+<div class="heading-row">
+
+<div>
+
+<div class="label">
+More than shopping
+</div>
+
+<h2 class="title">
+A store with a reason.
+</h2>
+
+</div>
+
+<p class="muted heading-note">
+Because the best products don't just
+look good — they change how you live.
+</p>
+
+</div>
+
+
+<div class="bento-grid">
+
+
+<div class="bento-card bento-large">
+
+<div class="label">
+The FutureYou philosophy
+</div>
+
+<h2>
+Buy less.
+Choose better.
+Become more.
+</h2>
+
+<p>
+Every product is selected around a simple
+idea: your environment influences your
+habits, and your habits influence your future.
+</p>
+
+<div class="bento-orbit"></div>
+
+</div>
+
+
+<div class="bento-card bento-light">
+
+<div class="bento-icon">✦</div>
+
+<h3>Curated</h3>
+
+<p>
+No endless scrolling. Just things
+that actually fit your direction.
+</p>
+
+</div>
+
+
+<div class="bento-card bento-peach">
+
+<div class="bento-icon">♡</div>
+
+<h3>Personal</h3>
+
+<p>
+Your journey creates a store
+that feels uniquely yours.
+</p>
+
+</div>
+
+
+<div class="bento-card bento-gold">
+
+<div class="bento-icon">↗</div>
+
+<h3>Purposeful</h3>
+
+<p>
+Products with a reason behind
+why they belong in your life.
+</p>
+
+</div>
+
+
+<div class="bento-card bento-light">
+
+<div class="bento-icon">∞</div>
+
+<h3>Growing</h3>
+
+<p>
+Your collection changes as
+you discover who you want to be.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     COLLECTIONS
+========================================================= -->
+
+<section class="section collection">
+
+<div class="container collection-grid">
+
+
+<div class="collection-card">
+
+<div class="label">
+FutureYou collection
+</div>
+
+<h2>
+The Creator's Desk.
+</h2>
+
+<p>
+Everything for people who turn
+blank pages into something meaningful.
+</p>
+
+<button class="primary"
+onclick="showToast('Creator collection selected ✦')">
+Explore Collection →
+</button>
+
+<div class="collection-circle"></div>
+
+</div>
+
+
+<div class="collection-card">
+
+<div class="label">
+FutureYou collection
+</div>
+
+<h2>
+The Focus Ritual.
+</h2>
+
+<p>
+A carefully chosen set of essentials
+for studying, thinking and doing your best work.
+</p>
+
+<button class="outline"
+onclick="showToast('Focus collection selected ✦')">
+Explore Collection →
+</button>
+
+<div class="collection-circle"></div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     WHY FUTUREYOU
+========================================================= -->
+
+<section class="section why" id="why">
+
+<div class="container why-grid">
+
+
+<div class="why-title">
+
+<div class="label">
+Why FutureYou?
+</div>
+
+<h2 class="title">
+Shopping should
+feel personal.
+</h2>
+
+<p class="muted" style="margin-top:20px;">
+Instead of asking “What do you want to buy?”,
+FutureYou asks a better question:
+“What are you becoming?”
+</p>
+
+</div>
+
+
+<div class="reasons">
+
+
+<div class="reason">
+
+<div class="reason-icon">
+✦
+</div>
+
+<div>
+<h3>Personalized discovery</h3>
+
+<p>
+Your interests and personality influence
+what appears in your collection.
+</p>
+</div>
+
+</div>
+
+
+<div class="reason">
+
+<div class="reason-icon">
+⌁
+</div>
+
+<div>
+<h3>Intentional products</h3>
+
+<p>
+Every product has a purpose beyond
+simply looking attractive.
+</p>
+</div>
+
+</div>
+
+
+<div class="reason">
+
+<div class="reason-icon">
+♡
+</div>
+
+<div>
+<h3>Built around you</h3>
+
+<p>
+Your wishlist, journey and preferences
+live inside one personal space.
+</p>
+</div>
+
+</div>
+
+
+<div class="reason">
+
+<div class="reason-icon">
+↗
+</div>
+
+<div>
+<h3>Designed for growth</h3>
+
+<p>
+Your collection evolves as your goals,
+interests and identity change.
+</p>
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     TESTIMONIALS
+========================================================= -->
+
+<section class="section testimonials">
+
+<div class="container">
+
+<div style="text-align:center;margin-bottom:45px;">
+
+<div class="label">
+People becoming
+</div>
+
+<h2 class="title">
+What our future builders say.
+</h2>
+
+</div>
+
+
+<div class="testimonial-grid">
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<div class="quote">
+“FutureYou doesn't feel like
+another shopping website.”
+</div>
+
+<div class="person">
+
+<div class="avatar">
+AR
+</div>
+
+<div>
+<b style="font-size:11px;">Aarav R.</b>
+<br>
+<small>Student & Creator</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<div class="quote">
+“I actually discovered products
+I didn't know I needed.”
+</div>
+
+<div class="person">
+
+<div class="avatar">
+SK
+</div>
+
+<div>
+<b style="font-size:11px;">Sneha K.</b>
+<br>
+<small>Designer</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<div class="quote">
+“It feels like someone designed
+a store specifically for me.”
+</div>
+
+<div class="person">
+
+<div class="avatar">
+RV
+</div>
+
+<div>
+<b style="font-size:11px;">Riya V.</b>
+<br>
+<small>Developer</small>
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     PROFILE
+========================================================= -->
+
+<section class="section profile" id="profile">
+
+<div class="container">
+
+<div class="heading-row">
+
+<div>
+
+<div class="label">
+Your personal space
+</div>
+
+<h2 class="title">
+My FutureYou.
+</h2>
+
+</div>
+
+<p class="muted heading-note">
+Your direction, wishlist and
+shopping journey in one place.
+</p>
+
+</div>
+
+
+<div class="profile-grid">
+
+
+<div class="profile-card">
+
+<div class="profile-avatar">
+FY
+</div>
+
+<h3>
+Future Explorer
+</h3>
+
+<p id="personaText">
+Take the FutureYou quiz to
+discover your direction.
+</p>
+
+<br>
+
+<button class="primary"
+onclick="scrollToSection('journey')">
+Discover My Direction
+</button>
+
+</div>
+
+
+<div class="stats">
+
+<div class="stat">
+
+<div class="stat-icon">
+♡
+</div>
+
+<small>
+Wishlist
+</small>
+
+<strong id="wishlistCount">
+0
+</strong>
+
+</div>
+
+
+<div class="stat">
+
+<div class="stat-icon">
+🛍
+</div>
+
+<small>
+Orders
+</small>
+
+<strong>
+0
+</strong>
+
+</div>
+
+
+<div class="stat">
+
+<div class="stat-icon">
+✦
+</div>
+
+<small>
+Journey
+</small>
+
+<strong>
+01
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<div class="footer-brand">
+Future<span>You</span>
+</div>
+
+<p class="footer-text">
+A thoughtful e-commerce experience
+for people building the next version
+of themselves.
+</p>
+
+</div>
+
+
+<div>
+
+<h4>Explore</h4>
+
+<a href="#discover">Discover</a>
+<a href="#journey">Future Quiz</a>
+<a href="#shop">Shop</a>
+<a href="#why">Our Story</a>
+
+</div>
+
+
+<div>
+
+<h4>Customer</h4>
+
+<a href="#">Shipping</a>
+<a href="#">Returns</a>
+<a href="#">FAQ</a>
+<a href="#">Contact</a>
+
+</div>
+
+
+<div>
+
+<h4>Follow</h4>
+
+<a href="#">Instagram</a>
+<a href="#">Pinterest</a>
+<a href="#">LinkedIn</a>
+<a href="#">YouTube</a>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 FutureYou — Become More.
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =========================================================
+     CART
+========================================================= -->
+
+<div class="overlay" id="overlay"
+onclick="closeCart()">
+</div>
+
+
+<div class="cart" id="cart">
+
+<div class="cart-head">
+
+<h3>
+Your Collection
+</h3>
+
+<button class="close"
+onclick="closeCart()">
+×
+</button>
+
+</div>
+
+
+<div class="cart-items" id="cartItems">
+
+<p style="font-size:11px;color:#888;">
+Your collection is empty.
+</p>
+
+</div>
+
+
+<div class="cart-bottom">
+
+<div class="total">
+
+<span>Total</span>
+
+<span id="cartTotal">
+₹0
+</span>
+
+</div>
+
+<button class="primary"
+style="width:100%;"
+onclick="checkout()">
+Continue to Checkout →
+</button>
+
+</div>
+
+</div>
+
+
+<!-- TOAST -->
+
+<div class="toast" id="toast">
+Added to your collection.
+</div>
+
+
+<script>
+
+/* =========================================================
+   DATA
+========================================================= */
+
+let cart = [];
+let wishlist = [];
+
+
+/* =========================================================
+   SCROLL
+========================================================= */
+
+function scrollToSection(id){
+
+    document
+    .getElementById(id)
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+/* =========================================================
+   TOAST
+========================================================= */
+
+function showToast(message){
+
+    const toast =
+    document.getElementById("toast");
+
+    toast.innerText = message;
+
+    toast.classList.add("show");
+
+    setTimeout(function(){
+
+        toast.classList.remove("show");
+
+    },2200);
+
+}
+
+
+/* =========================================================
+   CART
+========================================================= */
+
+function addCart(name,price){
+
+    cart.push({
+        name:name,
+        price:price
+    });
+
+    updateCart();
+
+    showToast(
+        name + " added to your collection ✦"
+    );
+
+}
+
+
+function updateCart(){
+
+    const list =
+    document.getElementById("cartItems");
+
+    const total =
+    document.getElementById("cartTotal");
+
+    const number =
+    document.getElementById("cartNumber");
+
+
+    number.innerText = cart.length;
+
+
+    if(cart.length === 0){
+
+        list.innerHTML = `
+        <p style="font-size:11px;color:#888;">
+        Your collection is empty.
+        </p>
+        `;
+
+        total.innerText = "₹0";
+
+        return;
+    }
+
+
+    let amount = 0;
+
+    list.innerHTML = "";
+
+
+    cart.forEach(function(item,index){
+
+        amount += item.price;
+
+        list.innerHTML += `
+
+        <div class="cart-item">
+
+            <div>
+
+                <b>${item.name}</b>
+
+                <br>
+
+                <small>
+                ₹${item.price}
+                </small>
+
+            </div>
+
+            <button
+            class="remove"
+            onclick="removeCart(${index})">
+
+            Remove
+
+            </button>
+
+        </div>
+
+        `;
+
+    });
+
+
+    total.innerText =
+    "₹" + amount;
+
+}
+
+
+function removeCart(index){
+
+    cart.splice(index,1);
+
+    updateCart();
+
+    showToast("Product removed.");
+
+}
+
+
+function openCart(){
+
+    document
+    .getElementById("cart")
+    .classList.add("open");
+
+    document
+    .getElementById("overlay")
+    .classList.add("show");
+
+}
+
+
+function closeCart(){
+
+    document
+    .getElementById("cart")
+    .classList.remove("open");
+
+    document
+    .getElementById("overlay")
+    .classList.remove("show");
+
+}
+
+
+function checkout(){
+
+    if(cart.length === 0){
+
+        showToast(
+            "Your collection is empty."
+        );
+
+        return;
+
+    }
+
+
+    let total =
+    cart.reduce(
+        (sum,item)=>
+        sum + item.price,
+        0
+    );
+
+
+    alert(
+        "Welcome to FutureYou ✦\n\n" +
+        "Order Total: ₹" +
+        total +
+        "\n\n" +
+        "Your next chapter starts here."
+    );
+
+
+    cart = [];
+
+    updateCart();
+
+    closeCart();
+
+}
+
+
+/* =========================================================
+   WISHLIST
+========================================================= */
+
+function wishlistItem(name){
+
+    if(!wishlist.includes(name)){
+
+        wishlist.push(name);
+
+        document
+        .getElementById("wishlistCount")
+        .innerText =
+        wishlist.length;
+
+        showToast(
+            name +
+            " saved to your wishlist ♡"
+        );
+
+    }
+    else{
+
+        showToast(
+            name +
+            " is already saved."
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+function searchProducts(){
+
+    let query =
+    document
+    .getElementById("search")
+    .value
+    .toLowerCase();
+
+
+    let products =
+    document
+    .querySelectorAll(".product");
+
+
+    products.forEach(function(product){
+
+        let name =
+        product.dataset.name;
+
+        if(name.includes(query)){
+
+            product.style.display =
+            "block";
+
+        }
+        else{
+
+            product.style.display =
+            "none";
+
+        }
+
+    });
+
+}
+
+
+/* =========================================================
+   PERSONA
+========================================================= */
+
+function choosePersona(persona){
+
+    document
+    .getElementById("personaText")
+    .innerText =
+    "Your direction: " +
+    persona;
+
+
+    showToast(
+        persona +
+        " selected ✦"
+    );
+
+
+    setTimeout(function(){
+
+        scrollToSection("journey");
+
+    },400);
+
+}
+
+
+/* =========================================================
+   QUIZ
+========================================================= */
+
+function finishQuiz(type){
+
+    const results = {
+
+        Creator:{
+            icon:"✦",
+            title:"The Creator",
+            text:
+            "You are driven by imagination, expression and original ideas. Your collection should help you turn inspiration into something real."
+        },
+
+        Coder:{
+            icon:"⌘",
+            title:"The Coder",
+            text:
+            "You enjoy solving problems and understanding how things work. Your collection should help you build, experiment and focus."
+        },
+
+        Scholar:{
+            icon:"⌑",
+            title:"The Scholar",
+            text:
+            "Curiosity is your advantage. Your collection should support learning, focus and continuous discovery."
+        },
+
+        Founder:{
+            icon:"↗",
+            title:"The Founder",
+            text:
+            "You see possibilities where others see problems. Your collection should help you turn ideas into action."
+        }
+
+    };
+
+
+    document
+    .getElementById("questionBox")
+    .style.display =
+    "none";
+
+
+    document
+    .getElementById("quizResult")
+    .style.display =
+    "block";
+
+
+    document
+    .getElementById("resultIcon")
+    .innerText =
+    results[type].icon;
+
+
+    document
+    .getElementById("resultTitle")
+    .innerText =
+    results[type].title;
+
+
+    document
+    .getElementById("resultText")
+    .innerText =
+    results[type].text;
+
+
+    document
+    .getElementById("personaText")
+    .innerText =
+    "Your direction: " +
+    results[type].title;
+
+
+    showToast(
+        "Your FutureYou direction is ready ✦"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
